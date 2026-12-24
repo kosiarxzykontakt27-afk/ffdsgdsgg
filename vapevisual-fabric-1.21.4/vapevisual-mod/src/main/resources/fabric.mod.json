@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "vapevisual",
+  "version": "${version}",
+  "name": "vapevisual",
+  "description": "Glass-style client menu with 136 visual modules. Press Right Shift to open.",
+  "authors": ["vapevisual"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.vapevisual.VapeVisualClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
